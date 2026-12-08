@@ -1,0 +1,38 @@
+{
+  "generated_utc": "2026-12-08T00:31:58+00:00",
+  "generated_et": "2026-12-07T19:31:58-05:00",
+  "feed_timestamp": "2026-12-08 00:31:48",
+  "underlying": "SPX",
+  "spot": 7222.54,
+  "spot_source": "current_price",
+  "front_expiry": "2026-12-08",
+  "regime_all_expiries": {
+    "label": "all expiries",
+    "contracts": 21702,
+    "total_oi": 22180665,
+    "net_gex_per_1pct": -74762405499,
+    "net_gex_billions": -74.762,
+    "regime": "negative",
+    "gamma_flip": 7444.2,
+    "spot_vs_flip": -221.7,
+    "call_wall": 7400.0,
+    "call_wall_gex": 7849668408,
+    "put_wall": 7000.0,
+    "put_wall_gex": 43617029679
+  },
+  "front_expiry_only": {
+    "label": "0DTE (2026-12-08)",
+    "contracts": 385,
+    "total_oi": 167526,
+    "net_gex_per_1pct": -3972066888,
+    "net_gex_billions": -3.972,
+    "regime": "negative",
+    "gamma_flip": 7327.4,
+    "spot_vs_flip": -104.8,
+    "call_wall": 7310.0,
+    "call_wall_gex": 111512382,
+    "put_wall": 7210.0,
+    "put_wall_gex": 309349922
+  },
+  "convention": "dealers long calls / short puts; r=q=0; $ per 1% move"
+}
